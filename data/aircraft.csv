@@ -1,0 +1,2 @@
+id,name,range_nm,cruise_kt,fuel_kg_per_nm,fuel_fixed_kg,co2_factor,min_runway_m
+A320,Airbus A320neo,3250,450,5.97,1000,3.16,2000
